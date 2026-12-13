@@ -111140,7 +111140,7 @@ $1(a){return a.d},
 $S:66}
 A.axp.prototype={
 $1(a){var s,r,q,p,o,n,m=this,l=m.a,k=a.a,j=l.a.i(0,k)
-if(j==null)j=a.r
+if(j==null)j=9999
 s=A.aw(a.c,t.W)
 s.iV(B.a_B)
 r=m.b
@@ -111149,7 +111149,7 @@ q=m.c
 if(q.l(0,k)){s.t(0,B.K)
 s.t(0,B.ac)}p=r.i(0,k)
 o=p==null?m.d.i(0,k):p
-if(o==null)o=a.w
+if(o==null)o=""
 p=!1
 if(r.i(0,k)==null)if(B.c.l(o,"\uc625\ub3d9"))r=!(q.l(0,k)&&o==="\uc625\ub3d9\uc608\ube44")
 else r=p
